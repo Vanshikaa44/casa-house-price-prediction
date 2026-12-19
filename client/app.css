@@ -1,0 +1,287 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5f3ed;
+    color: #263b32;
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+}
+
+/* Header */
+
+header {
+    height: 85px;
+    padding: 0 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e5e1d8;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: -2px;
+}
+
+.logo span {
+    color: #ad8054;
+}
+
+header p {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #898b80;
+}
+
+/* Main section */
+
+main {
+    max-width: 850px;
+    margin: auto;
+    padding: 60px 25px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.tagline {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #ad8054;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 47px;
+    line-height: 1.2;
+    font-weight: 500;
+}
+
+h1 span {
+    color: #ad8054;
+    font-style: italic;
+}
+
+.subtitle {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #85877d;
+}
+
+/* Calculator card */
+
+.calculator {
+    max-width: 590px;
+    margin: auto;
+    padding: 38px 42px;
+    background: #fffefa;
+    border: 1px solid #e8e4da;
+    border-radius: 5px;
+    box-shadow: 0 15px 45px rgba(40, 50, 40, 0.06);
+}
+
+.heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.small-title {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #ad8054;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.icon {
+    font-size: 38px;
+    color: #ad8054;
+}
+
+/* Form fields */
+
+.form-group {
+    margin-bottom: 24px;
+}
+
+.form-group > label {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #777b70;
+    margin-bottom: 11px;
+}
+
+input[type="number"],
+select {
+    width: 100%;
+    height: 49px;
+    padding: 0 14px;
+    background: #f8f7f2;
+    border: 1px solid #e5e2d8;
+    border-radius: 3px;
+    outline: none;
+    color: #263b32;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+}
+
+input:focus,
+select:focus {
+    border-color: #ad8054;
+    background: white;
+}
+
+/* Radio buttons */
+
+.radio-options {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.radio-card {
+    flex: 1;
+    min-width: 65px;
+    cursor: pointer;
+}
+
+.radio-card input {
+    display: none;
+}
+
+.radio-card span {
+    display: block;
+    text-align: center;
+    padding: 13px 5px;
+    border: 1px solid #e5e2d8;
+    background: #f8f7f2;
+    border-radius: 3px;
+    font-size: 12px;
+    color: #555c52;
+    transition: 0.25s;
+}
+
+.radio-card input:checked + span {
+    background: #263b32;
+    color: white;
+    border-color: #263b32;
+}
+
+.radio-card:hover span {
+    border-color: #ad8054;
+}
+
+/* Button */
+
+button {
+    width: 100%;
+    height: 53px;
+    background: #263b32;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 5px;
+}
+
+button span {
+    margin-left: 12px;
+    font-size: 18px;
+}
+
+button:hover {
+    background: #ad8054;
+}
+
+/* Result */
+
+#uiEstimatedPrice {
+    margin-top: 22px;
+    text-align: center;
+    color: #263b32;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+
+.note {
+    text-align: center;
+    font-size: 10px;
+    color: #99998f;
+    margin-top: 17px;
+}
+
+/* Footer */
+
+footer {
+    max-width: 800px;
+    margin: 0 auto 25px;
+    padding: 20px;
+    border-top: 1px solid #e5e1d8;
+    display: flex;
+    justify-content: space-between;
+    color: #929388;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 600px) {
+    header {
+        padding: 0 22px;
+    }
+
+    header p {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    main {
+        padding-top: 40px;
+    }
+
+    h1 {
+        font-size: 35px;
+    }
+
+    .calculator {
+        padding: 27px 20px;
+    }
+
+    .radio-options {
+        gap: 6px;
+    }
+
+    .radio-card {
+        min-width: 48px;
+    }
+
+    .radio-card span {
+        font-size: 11px;
+    }
+}

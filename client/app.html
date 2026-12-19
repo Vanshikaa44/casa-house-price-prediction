@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Casa | Property Price Estimator</title>
+
+    <link rel="stylesheet" href="app.css">
+    <link rel="icon" type="image/svg+xml" href="casa.svg">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">casa<span>.</span></div>
+    <p>REAL ESTATE INTELLIGENCE</p>
+</header>
+
+<main>
+
+    <section class="intro">
+        <p class="tagline">FIND YOUR PLACE</p>
+
+        <h1>Discover the value<br>of your <span>dream home.</span></h1>
+
+        <p class="subtitle">
+            A smarter way to estimate property prices in Bangalore.
+        </p>
+    </section>
+
+    <section class="calculator">
+
+        <div class="heading">
+            <div>
+                <p class="small-title">PROPERTY DETAILS</p>
+                <h2>Estimate your home</h2>
+            </div>
+            <div class="icon">⌂</div>
+        </div>
+
+        <!-- Location -->
+        <div class="form-group">
+            <label>PROPERTY LOCATION</label>
+
+            <select id="uiLocations">
+                <option value="" disabled selected>
+                    Select a location
+                </option>
+            </select>
+        </div>
+
+        <!-- Area -->
+        <div class="form-group">
+            <label>TOTAL AREA (SQFT)</label>
+
+            <input
+                type="number"
+                id="uiSqft"
+                placeholder="Enter property area"
+                min="1"
+            >
+        </div>
+
+        <!-- BHK -->
+        <div class="form-group">
+            <label>NUMBER OF BEDROOMS</label>
+
+            <div class="radio-options">
+                <label class="radio-card">
+                    <input type="radio" name="uiBHK" value="1">
+                    <span>1 BHK</span>
+                </label>
+
+                <label class="radio-card">
+                    <input type="radio" name="uiBHK" value="2" checked>
+                    <span>2 BHK</span>
+                </label>
+
+                <label class="radio-card">
+                    <input type="radio" name="uiBHK" value="3">
+                    <span>3 BHK</span>
+                </label>
+
+                <label class="radio-card">
+                    <input type="radio" name="uiBHK" value="4">
+                    <span>4 BHK</span>
+                </label>
+
+                <label class="radio-card">
+                    <input type="radio" name="uiBHK" value="5">
+                    <span>5 BHK</span>
+                </label>
+            </div>
+        </div>
+
+        <!-- Bathrooms -->
+        <div class="form-group">
+            <label>NUMBER OF BATHROOMS</label>
+
+            <div class="radio-options">
+                <label class="radio-card">
+                    <input type="radio" name="uiBathrooms" value="1">
+                    <span>1</span>
+                </label>
+
+                <label class="radio-card">
+                    <input type="radio" name="uiBathrooms" value="2" checked>
+                    <span>2</span>
+                </label>
+
+                <label class="radio-card">
+                    <input type="radio" name="uiBathrooms" value="3">
+                    <span>3</span>
+                </label>
+
+                <label class="radio-card">
+                    <input type="radio" name="uiBathrooms" value="4">
+                    <span>4</span>
+                </label>
+
+                <label class="radio-card">
+                    <input type="radio" name="uiBathrooms" value="5">
+                    <span>5</span>
+                </label>
+            </div>
+        </div>
+
+        <!-- Estimate button -->
+        <button onclick="onClickedEstimatePrice()">
+            Estimate Property Price <span>→</span>
+        </button>
+
+        <!-- Result -->
+        <div id="uiEstimatedPrice"></div>
+
+        <p class="note">
+            Estimated using machine learning technology.
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+    <span>CASA © 2026</span>
+    <span>MADE FOR BETTER LIVING</span>
+</footer>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
