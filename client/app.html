@@ -7,8 +7,8 @@
 
     <title>Casa | Property Price Estimator</title>
 
-    <link rel="stylesheet" href="app.css">
-    <link rel="icon" type="image/svg+xml" href="casa.svg">
+    <link rel="stylesheet" href="/app.css">
+    <link rel="icon" type="image/svg+xml" href="/casa.svg">
 
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
@@ -24,9 +24,7 @@
 
     <section class="intro">
         <p class="tagline">FIND YOUR PLACE</p>
-
         <h1>Discover the value<br>of your <span>dream home.</span></h1>
-
         <p class="subtitle">
             A smarter way to estimate property prices in Bangalore.
         </p>
@@ -42,10 +40,8 @@
             <div class="icon">⌂</div>
         </div>
 
-        <!-- Location -->
         <div class="form-group">
             <label>PROPERTY LOCATION</label>
-
             <select id="uiLocations">
                 <option value="" disabled selected>
                     Select a location
@@ -53,10 +49,8 @@
             </select>
         </div>
 
-        <!-- Area -->
         <div class="form-group">
             <label>TOTAL AREA (SQFT)</label>
-
             <input
                 type="number"
                 id="uiSqft"
@@ -65,31 +59,25 @@
             >
         </div>
 
-        <!-- BHK -->
         <div class="form-group">
             <label>NUMBER OF BEDROOMS</label>
-
             <div class="radio-options">
                 <label class="radio-card">
                     <input type="radio" name="uiBHK" value="1">
                     <span>1 BHK</span>
                 </label>
-
                 <label class="radio-card">
                     <input type="radio" name="uiBHK" value="2" checked>
                     <span>2 BHK</span>
                 </label>
-
                 <label class="radio-card">
                     <input type="radio" name="uiBHK" value="3">
                     <span>3 BHK</span>
                 </label>
-
                 <label class="radio-card">
                     <input type="radio" name="uiBHK" value="4">
                     <span>4 BHK</span>
                 </label>
-
                 <label class="radio-card">
                     <input type="radio" name="uiBHK" value="5">
                     <span>5 BHK</span>
@@ -97,31 +85,25 @@
             </div>
         </div>
 
-        <!-- Bathrooms -->
         <div class="form-group">
             <label>NUMBER OF BATHROOMS</label>
-
             <div class="radio-options">
                 <label class="radio-card">
                     <input type="radio" name="uiBathrooms" value="1">
                     <span>1</span>
                 </label>
-
                 <label class="radio-card">
                     <input type="radio" name="uiBathrooms" value="2" checked>
                     <span>2</span>
                 </label>
-
                 <label class="radio-card">
                     <input type="radio" name="uiBathrooms" value="3">
                     <span>3</span>
                 </label>
-
                 <label class="radio-card">
                     <input type="radio" name="uiBathrooms" value="4">
                     <span>4</span>
                 </label>
-
                 <label class="radio-card">
                     <input type="radio" name="uiBathrooms" value="5">
                     <span>5</span>
@@ -129,12 +111,10 @@
             </div>
         </div>
 
-        <!-- Estimate button -->
         <button onclick="onClickedEstimatePrice()">
             Estimate Property Price <span>→</span>
         </button>
 
-        <!-- Result -->
         <div id="uiEstimatedPrice"></div>
 
         <p class="note">
@@ -151,7 +131,7 @@
 </footer>
 
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-<script src="app.js"></script>
+<script src="/app.js"></script>
 
 </body>
 </html>
